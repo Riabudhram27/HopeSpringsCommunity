@@ -1,0 +1,13 @@
+<svg xmlns="https://www.w3.org/2000/svg" width="900" height="550" viewBox="0 0 900 550" role="img" aria-labelled="title">
+<title>Hopesprings hero illustrations</title>
+<rect width="900" height="550" fill="#fbf7f2"/>
+<g>
+<rect x="60" y="360" width="780" height="90" fill="#ffd9d2" rx="14"/>
+<circle cx="770" cy="120" r="40" fill="#ff6f61"/>
+<rect x="160" y="280" width="130" height="60" fill="#a7e7dc" rx="10"/>
+ <rect x="320" y="280" width="130" height="60" fill="#a7e7dc" rx="10"/>
+ <rect x="480" y="280" width="130" height="60" fill="#a7e7dc" rx="10"/>
+ <text x="60" y="120" font-family="Merriweather,Georgia" font-size="40" fill="#028f76">HopeSprings Community</text>
+ <text x="60" y="165" font-family="Open Sans, Arial" font-size="24" fill="#333">Nurturing potential. Empowering youth.</text>
+ </g>
+ </svg> 
